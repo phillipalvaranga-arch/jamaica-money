@@ -13,7 +13,7 @@
    "ytd": 5.28,
    "asOf": "November 25, 2026",
    "source": "https://www.provenwealth.com/rates/",
-   "read": "2026-11-28T21:57:38Z",
+   "read": "2026-12-01T04:03:26Z",
    "auto": true
   },
   {
@@ -28,7 +28,7 @@
    "ytd": 2.24,
    "asOf": "November 25, 2026",
    "source": "https://www.provenwealth.com/rates/",
-   "read": "2026-11-28T21:57:38Z",
+   "read": "2026-12-01T04:03:26Z",
    "auto": true
   },
   {
@@ -38,12 +38,12 @@
    "cur": "JMD",
    "kind": "yield",
    "label": "Yield",
-   "value": 4.41,
+   "value": 4.4,
    "g12": 4.22,
-   "ytd": 3.79,
-   "asOf": "November 25, 2026",
+   "ytd": 3.82,
+   "asOf": "November 27, 2026",
    "source": "https://jm.scotiabank.com/scotia-investments/fund-prices.html",
-   "read": "2026-11-28T21:57:38Z",
+   "read": "2026-12-01T04:03:26Z",
    "auto": true
   },
   {
@@ -54,11 +54,11 @@
    "kind": "growth",
    "label": "No yield published",
    "value": null,
-   "g12": 3.31,
-   "ytd": 2.96,
-   "asOf": "November 25, 2026",
+   "g12": 3.32,
+   "ytd": 2.98,
+   "asOf": "November 27, 2026",
    "source": "https://jm.scotiabank.com/scotia-investments/fund-prices.html",
-   "read": "2026-11-28T21:57:38Z",
+   "read": "2026-12-01T04:03:26Z",
    "auto": true
   },
   {
@@ -74,7 +74,7 @@
    "asOf": "November 27, 2026",
    "min": "J$15,000",
    "source": "https://www.barita.com/rates/",
-   "read": "2026-11-28T21:57:38Z",
+   "read": "2026-12-01T04:03:26Z",
    "auto": true
   },
   {
@@ -89,7 +89,7 @@
    "ytd": 7.04,
    "asOf": "November 26, 2026",
    "source": "https://gk-capital.com/gk-mutual-funds/",
-   "read": "2026-11-28T21:57:38Z",
+   "read": "2026-12-01T04:03:26Z",
    "auto": true
   },
   {
@@ -112,10 +112,10 @@
    "kind": "rate",
    "label": "Rate",
    "value": 1.02,
-   "asOf": "November 27, 2026",
+   "asOf": "November 30, 2026",
    "source": "https://jm.jmmb.com/rates-fees",
    "note": "This is the only money market rate JMMB lists on its public rates page. Ask JMMB for Sure Investor rates.",
-   "read": "2026-11-28T21:57:38Z",
+   "read": "2026-12-01T04:03:26Z",
    "auto": true
   },
   {
@@ -227,5 +227,5 @@
    "https://taxsummaries.pwc.com/jamaica/corporate/withholding-taxes"
   ]
  },
- "fetched": "2026-11-28T21:57:38Z"
+ "fetched": "2026-12-01T04:03:26Z"
 }
