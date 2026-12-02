@@ -124,3 +124,11 @@ ul.src li{font-size:.88rem}
 .offline{background:#fff3cd;color:#5c4600;border-radius:10px;padding:8px 12px;font-size:.85rem;margin-top:10px}
 @media(min-width:1000px){.tabs{max-width:none}}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* Master Plan tab */
+.tabs button.plan{color:var(--gold)}
+@media(max-width:420px){.tabs button{font-size:.68rem}}
+.planlinks{margin:8px 0 4px}.planlinks .btn{display:inline-flex;align-items:center;text-decoration:none;color:#fff}
+.upd{position:fixed;left:0;right:0;bottom:calc(84px + env(safe-area-inset-bottom));display:flex;justify-content:center;z-index:50;pointer-events:none}
+.upd[hidden]{display:none}
+.upd button{pointer-events:auto;background:var(--gold);color:#000;border:0;border-radius:999px;padding:12px 20px;font-weight:700;font-size:1rem;box-shadow:0 4px 18px rgba(0,0,0,.35);cursor:pointer}

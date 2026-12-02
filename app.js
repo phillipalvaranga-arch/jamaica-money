@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = 'v1 · Nov 2026';
+const VERSION = 'App version v2 · Dec 2026';
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -266,7 +266,25 @@ async function loadAll() {
 }
 syncTheme();
 const start = (location.hash || '').slice(1);
-if (['rates', 'stocks', 'fx', 'calc', 'more'].includes(start)) showTab(start, false);
-window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (['rates', 'stocks', 'fx', 'calc', 'more'].includes(h)) showTab(h, false); });
+const TABS = ['plan', 'rates', 'stocks', 'fx', 'calc', 'more'];
+/* Master Plan (shared with the Master Plan app): #plan, or #/jmmb #/house #/debts #/sync */
+MasterPlan.mount($('#mp-root'), { host: 'jm' });
+function route() {
+  const h = location.hash.slice(1); const m = /^\/(jmmb|house|debts|sync)/.exec(h);
+  if (m) { showTab('plan', false); MasterPlan.openView(m[1]); return; }
+  if (TABS.includes(h)) showTab(h, false);
+}
+if (start || location.hash) route();
+window.addEventListener('hashchange', route);
 loadAll(); loadLive();
-if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+/* Update banner: shows when a newer version has been installed in the background. */
+const showUpdate = () => { $('#upd').hidden = false; };
+$('#updBtn').addEventListener('click', () => location.reload());
+if ('serviceWorker' in navigator) {
+  let had = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (had) showUpdate(); had = true; });
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').then((reg) => {
+    if (reg.waiting && navigator.serviceWorker.controller) showUpdate();
+    reg.addEventListener('updatefound', () => { const w = reg.installing; if (w) w.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) showUpdate(); }); });
+  }).catch(() => {}));
+}

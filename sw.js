@@ -1,6 +1,6 @@
-const C = 'jamaica-money-v1';
+const C = 'jamaica-money-v2';
 const F = [
-  './', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest',
+  './', 'index.html', 'style.css?v=2', 'mp.css?v=2', 'mp-data.js?v=2', 'mp-ui.js?v=2', 'app.js', 'manifest.webmanifest',
   'data/rates.json', 'data/boj.json', 'data/jse.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon.png'
 ];

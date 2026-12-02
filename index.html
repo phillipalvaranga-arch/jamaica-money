@@ -13,10 +13,12 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/favicon.png">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="mp.css?v=2">
   <script>try{var t=localStorage.getItem('jm-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
 </head>
 <body>
+  <div id="upd" class="upd" hidden><button type="button" id="updBtn">Update available — tap to refresh</button></div>
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <div class="brand">
@@ -31,6 +33,7 @@
   <div class="stripe" aria-hidden="true"></div>
 
   <nav class="tabs" aria-label="Sections">
+    <button type="button" data-tab="plan" class="plan"><span class="ti">★</span>Master Plan</button>
     <button type="button" data-tab="rates" class="on"><span class="ti">%</span>Rates</button>
     <button type="button" data-tab="stocks"><span class="ti">▲</span>Stocks</button>
     <button type="button" data-tab="fx"><span class="ti">⇄</span>Exchange</button>
@@ -39,6 +42,14 @@
   </nav>
 
   <main id="main">
+    <!-- MASTER PLAN -->
+    <section id="tab-plan" class="tab" aria-labelledby="h-plan" hidden>
+      <h1 id="h-plan">Master Plan</h1>
+      <p class="lead">Buy a house in Jamaica through NHT, save in JMMB every week, and pay off all debts. Shared with the Master Plan app.</p>
+      <div class="planlinks"><a class="btn" href="https://phillipalvaranga-arch.github.io/master-plan/" target="_blank" rel="noopener">Open the Master Plan app ↗</a></div>
+      <div id="mp-root"></div>
+    </section>
+
     <!-- RATES -->
     <section id="tab-rates" class="tab on" aria-labelledby="h-rates">
       <h1 id="h-rates">Money market rates</h1>
@@ -184,8 +195,9 @@
       </div>
       <div class="card">
         <h2>Your privacy</h2>
-        <p>Your watchlist and settings are saved only on this device. The app never asks for your TRN, Social Security number, bank or card numbers, PINs, or passwords, and it has no login.</p>
+        <p>Your watchlist, settings and Master Plan are saved on this device. If you turn on Master Plan sync, your plan also goes to your own private GitHub Gist, using a token that stays on this device. The app never asks for your TRN, Social Security number, bank or card numbers, PINs, or passwords, and it has no login.</p>
         <button type="button" class="btn ghost" id="clearData">Clear my watchlist and settings</button>
+        <p class="fine">This does not delete your Master Plan. Use the Master Plan tab to export or manage it.</p>
       </div>
       <div class="card warn">
         <h2>Important</h2>
@@ -195,6 +207,8 @@
     </section>
   </main>
 
+  <script src="mp-data.js?v=2"></script>
+  <script src="mp-ui.js?v=2"></script>
   <script src="app.js"></script>
 </body>
 </html>
