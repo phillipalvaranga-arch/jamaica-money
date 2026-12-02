@@ -2,7 +2,7 @@
 (function (root) {
   'use strict';
   var D = root.MPData;
-  var UI_VERSION = 1;
+  var UI_VERSION = 2;
   var LINKS = { jamaica: 'https://phillipalvaranga-arch.github.io/jamaica-money/', plan: 'https://phillipalvaranga-arch.github.io/master-plan/', jmmb: 'https://www.jmmb.com/', nht: 'https://www.nht.gov.jm/' };
   var VIEWS = [['jmmb', 'JMMB $50 a week'], ['house', 'Jamaica house'], ['debts', 'Pay off debts'], ['sync', 'Sync & backup']];
   var st, el, host = 'plan', view = 'jmmb', editDebt = '', showAllDeposits = false, syncMsg = null, syncing = false, pushTimer = null, onView = null, token = '';
@@ -46,12 +46,16 @@
   function connectedBar() {
     var linked = !!D.getToken();
     var status = linked ? 'Sync on \u00B7 last ' + esc(ago(D.getLastSync())) : 'Sync off (this device only)';
-    var l1 = host === 'plan' ? '<a class="mp-lk" href="' + LINKS.jamaica + '">Jamaica Money Market</a>' : '<a class="mp-lk" href="' + LINKS.plan + '">Master Plan app</a>';
+    var l1 = host === 'plan' ? '<a class="mp-lk" href="' + LINKS.jamaica + '" target="_blank" rel="noopener">Jamaica Money Market</a>'
+      : host === 'jm' ? '<a class="mp-lk" href="' + LINKS.plan + '" target="_blank" rel="noopener">Master Plan app</a>'
+      : '<a class="mp-lk" href="' + LINKS.plan + '" target="_blank" rel="noopener">Master Plan app \u2197</a><a class="mp-lk" href="' + LINKS.jamaica + '" target="_blank" rel="noopener">Jamaica Money Market \u2197</a>';
+    var ledger = host === 'ledger' ? '<span class="mp-lk mp-soft">\u2714 You are in Personal Ledger (PC)</span>'
+      : '<span class="mp-lk mp-soft" title="Personal Ledger on the PC uses the same master-plan.json">\u2714 Personal Ledger (PC) \u2014 connected via Sync &amp; backup</span>';
+    var note = host === 'ledger' ? '<div class="mp-conn-note">Personal Ledger is a file on this PC, so it saves its data separately from the websites. <b>Sync &amp; backup</b> (your own GitHub token and the shared <b>master-plan.json</b> Gist) or <b>Export / Import master-plan.json</b> keeps it matching Master Plan and Jamaica Money Market.</div>' : '';
     return '<div class="mp-conn"><b>Connected apps</b> ' + l1 +
       '<a class="mp-lk" href="' + LINKS.jmmb + '" target="_blank" rel="noopener">JMMB \u2197</a>' +
-      '<a class="mp-lk" href="' + LINKS.nht + '" target="_blank" rel="noopener">NHT \u2197</a>' +
-      '<span class="mp-lk mp-soft" title="Connects when the PC is back online">Personal Ledger (PC) \u2014 coming soon</span>' +
-      '<a class="mp-sync-s ' + (linked ? 'on' : '') + '" href="#/sync" data-act="gosync">' + status + '</a></div>';
+      '<a class="mp-lk" href="' + LINKS.nht + '" target="_blank" rel="noopener">NHT \u2197</a>' + ledger +
+      '<a class="mp-sync-s ' + (linked ? 'on' : '') + '" href="#/sync" data-act="gosync">' + status + '</a>' + note + '</div>';
   }
   function nav() {
     return '<div class="mp-chips" role="tablist">' + VIEWS.map(function (v) { return '<button type="button" role="tab" class="mp-chip' + (v[0] === view ? ' on' : '') + '" data-act="view" data-v="' + v[0] + '">' + v[1] + '</button>'; }).join('') + '</div>';
@@ -148,7 +152,7 @@
         '<form class="mp-form" data-form="token"><label>Your GitHub token (gist permission only)<input name="token" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" required placeholder="Paste token"></label><button class="mp-btn" type="submit"' + (syncing ? ' disabled' : '') + '>Connect &amp; sync</button></form>' +
         '<p class="mp-fine">Never send your token in a chat. If you ever do, delete it on GitHub and make a new one.</p></div>';
     }
-    h += '</div><div class="mp-sec"><h2>Backup file</h2><p class="mp-lead">Works with no internet and no token. Export saves master-plan.json. Import <b>merges</b> a file into what you have, and nothing is deleted.</p>' +
+    h += '</div><div class="mp-sec"><h2>How the apps connect</h2><p>Master Plan (website), Jamaica Money Market (website) and Personal Ledger (file on the PC) all use the same <b>master-plan.json</b>. Websites on github.io already share data when opened in the same browser. The PC ledger saves its own copy, so it needs <b>Sync &amp; backup</b> (one token pasted into each app) or <b>Export / Import</b> to match them.</p></div><div class="mp-sec"><h2>Backup file</h2><p class="mp-lead">Works with no internet and no token. Export saves master-plan.json. Import <b>merges</b> a file into what you have, and nothing is deleted.</p>' +
       '<div class="mp-actions"><button type="button" class="mp-btn" data-act="export">Export Master Plan (.json)</button><button type="button" class="mp-btn ghost" data-act="import">Import Master Plan (.json)</button><input type="file" id="mpFile" accept=".json,application/json" hidden></div></div>' +
       '<div class="mp-sec"><h2>Privacy</h2><p>Your plan is saved on this device. This app never asks for your TRN, Social Security number, bank, JMMB or card numbers, PINs or passwords. It is for planning only and does not move any money.</p></div>';
     return h;

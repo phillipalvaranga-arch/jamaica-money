@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = 'App version v2 · Dec 2026';
+const VERSION = 'App version v3 · Dec 2026';
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));

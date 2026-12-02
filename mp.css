@@ -57,3 +57,4 @@ html.dark .mp-lk{color:var(--mp-gold)}
 .mp-debt.paid{opacity:.8}
 .mp-steps{margin:0 0 10px;padding-left:20px}
 .mp-msg{padding:9px 12px;border-radius:10px;background:var(--mp-chip)}.mp-msg.ok{border-left:4px solid var(--mp-pos)}.mp-msg.bad{border-left:4px solid var(--mp-neg);color:var(--mp-neg)}
+.mp-conn-note{flex-basis:100%;font-size:.82rem;color:var(--mp-mute);border-top:1px dashed var(--mp-line);padding-top:7px;margin-top:2px}
