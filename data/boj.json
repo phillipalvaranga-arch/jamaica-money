@@ -4,12 +4,12 @@
   "since": "18 November 2026",
   "next": "18 December 2026",
   "source": "https://boj.org.jm/core-functions/monetary-policy/policy-schedule/summary-of-decisions/",
-  "read": "2026-12-04T11:12:50Z"
+  "read": "2026-12-04T21:34:16Z"
  },
  "inflation": {
   "rate": 8.2,
   "month": "October 2026",
-  "read": "2026-12-04T11:12:50Z",
+  "read": "2026-12-04T21:34:16Z",
   "source": "https://boj.org.jm/"
  },
  "target": [
@@ -17,26 +17,26 @@
   6.0
  ],
  "fx": {
-  "date": "03 Dec 26",
+  "date": "04 Dec 26",
   "rates": {
    "USD": {
-    "buy": 157.2917,
-    "sell": 159.12
+    "buy": 157.6279,
+    "sell": 159.1264
    },
    "CAD": {
-    "buy": 110.372,
-    "sell": 111.0309
+    "buy": 105.668,
+    "sell": 112.6921
    },
    "GBP": {
-    "buy": 203.3985,
-    "sell": 206.4627
+    "buy": 201.9821,
+    "sell": 207.0194
    },
    "EUR": {
-    "buy": 170.206,
-    "sell": 175.1845
+    "buy": 167.6288,
+    "sell": 175.208
    }
   },
-  "read": "2026-12-04T11:12:50Z",
+  "read": "2026-12-04T21:34:16Z",
   "note": "Bank of Jamaica weighted average buy and sell rates for the day, as shown on the BOJ home page.",
   "source": "https://boj.org.jm/",
   "more": "https://boj.org.jm/market/foreign-exchange/daily-fx-spot-trading-summary/"
@@ -44,8 +44,8 @@
  "cd30": {
   "rate": 6.75,
   "date": "01 December 2026",
-  "read": "2026-12-04T11:12:50Z",
+  "read": "2026-12-04T21:34:16Z",
   "source": "https://boj.org.jm/category/notices/money-market/"
  },
- "fetched": "2026-12-04T11:12:50Z"
+ "fetched": "2026-12-04T21:34:16Z"
 }

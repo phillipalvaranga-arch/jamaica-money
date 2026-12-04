@@ -13,7 +13,7 @@
    "ytd": 5.15,
    "asOf": "November 30, 2026",
    "source": "https://www.provenwealth.com/rates/",
-   "read": "2026-12-04T11:12:50Z",
+   "read": "2026-12-04T21:34:16Z",
    "auto": true
   },
   {
@@ -28,7 +28,7 @@
    "ytd": 2.08,
    "asOf": "November 30, 2026",
    "source": "https://www.provenwealth.com/rates/",
-   "read": "2026-12-04T11:12:50Z",
+   "read": "2026-12-04T21:34:16Z",
    "auto": true
   },
   {
@@ -38,12 +38,12 @@
    "cur": "JMD",
    "kind": "yield",
    "label": "Yield",
-   "value": 4.5,
+   "value": 4.34,
    "g12": 4.22,
-   "ytd": 3.88,
-   "asOf": "December 2, 2026",
+   "ytd": 3.89,
+   "asOf": "December 3, 2026",
    "source": "https://jm.scotiabank.com/scotia-investments/fund-prices.html",
-   "read": "2026-12-04T11:12:50Z",
+   "read": "2026-12-04T21:34:16Z",
    "auto": true
   },
   {
@@ -55,10 +55,10 @@
    "label": "No yield published",
    "value": null,
    "g12": 3.33,
-   "ytd": 3.03,
-   "asOf": "December 2, 2026",
+   "ytd": 3.04,
+   "asOf": "December 3, 2026",
    "source": "https://jm.scotiabank.com/scotia-investments/fund-prices.html",
-   "read": "2026-12-04T11:12:50Z",
+   "read": "2026-12-04T21:34:16Z",
    "auto": true
   },
   {
@@ -89,7 +89,7 @@
    "ytd": 7.04,
    "asOf": "November 26, 2026",
    "source": "https://gk-capital.com/gk-mutual-funds/",
-   "read": "2026-12-04T11:12:50Z",
+   "read": "2026-12-04T21:34:16Z",
    "auto": true
   },
   {
@@ -112,10 +112,10 @@
    "kind": "rate",
    "label": "Rate",
    "value": 1.02,
-   "asOf": "December 3, 2026",
+   "asOf": "December 4, 2026",
    "source": "https://jm.jmmb.com/rates-fees",
    "note": "This is the only money market rate JMMB lists on its public rates page. Ask JMMB for Sure Investor rates.",
-   "read": "2026-12-04T11:12:50Z",
+   "read": "2026-12-04T21:34:16Z",
    "auto": true
   },
   {
@@ -227,5 +227,5 @@
    "https://taxsummaries.pwc.com/jamaica/corporate/withholding-taxes"
   ]
  },
- "fetched": "2026-12-04T11:12:50Z"
+ "fetched": "2026-12-04T21:34:16Z"
 }
