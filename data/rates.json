@@ -13,7 +13,7 @@
    "ytd": 5.55,
    "asOf": "December 17, 2026",
    "source": "https://www.provenwealth.com/rates/",
-   "read": "2026-12-23T02:49:01Z",
+   "read": "2026-12-23T19:40:11Z",
    "auto": true
   },
   {
@@ -28,7 +28,7 @@
    "ytd": 2.4,
    "asOf": "December 17, 2026",
    "source": "https://www.provenwealth.com/rates/",
-   "read": "2026-12-23T02:49:01Z",
+   "read": "2026-12-23T19:40:11Z",
    "auto": true
   },
   {
@@ -38,12 +38,12 @@
    "cur": "JMD",
    "kind": "yield",
    "label": "Yield",
-   "value": 4.54,
-   "g12": 4.26,
-   "ytd": 4.12,
-   "asOf": "December 21, 2026",
+   "value": 4.67,
+   "g12": 4.24,
+   "ytd": 4.13,
+   "asOf": "December 22, 2026",
    "source": "https://jm.scotiabank.com/scotia-investments/fund-prices.html",
-   "read": "2026-12-23T02:49:01Z",
+   "read": "2026-12-23T19:40:11Z",
    "auto": true
   },
   {
@@ -54,11 +54,11 @@
    "kind": "growth",
    "label": "No yield published",
    "value": null,
-   "g12": 3.31,
-   "ytd": 3.22,
-   "asOf": "December 21, 2026",
+   "g12": 3.3,
+   "ytd": 3.23,
+   "asOf": "December 22, 2026",
    "source": "https://jm.scotiabank.com/scotia-investments/fund-prices.html",
-   "read": "2026-12-23T02:49:01Z",
+   "read": "2026-12-23T19:40:11Z",
    "auto": true
   },
   {
@@ -89,7 +89,7 @@
    "ytd": 7.36,
    "asOf": "December 4, 2026",
    "source": "https://gk-capital.com/gk-mutual-funds/",
-   "read": "2026-12-23T02:49:01Z",
+   "read": "2026-12-23T19:40:11Z",
    "auto": true
   },
   {
@@ -112,10 +112,10 @@
    "kind": "rate",
    "label": "Rate",
    "value": 1.02,
-   "asOf": "December 22, 2026",
+   "asOf": "December 23, 2026",
    "source": "https://jm.jmmb.com/rates-fees",
    "note": "This is the only money market rate JMMB lists on its public rates page. Ask JMMB for Sure Investor rates.",
-   "read": "2026-12-23T02:49:01Z",
+   "read": "2026-12-23T19:40:11Z",
    "auto": true
   },
   {
@@ -227,5 +227,5 @@
    "https://taxsummaries.pwc.com/jamaica/corporate/withholding-taxes"
   ]
  },
- "fetched": "2026-12-23T02:49:01Z"
+ "fetched": "2026-12-23T19:40:11Z"
 }
