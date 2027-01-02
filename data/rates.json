@@ -13,7 +13,7 @@
    "ytd": 5.55,
    "asOf": "December 17, 2026",
    "source": "https://www.provenwealth.com/rates/",
-   "read": "2027-01-02T00:14:42Z",
+   "read": "2027-01-02T02:51:52Z",
    "auto": true
   },
   {
@@ -28,7 +28,7 @@
    "ytd": 2.4,
    "asOf": "December 17, 2026",
    "source": "https://www.provenwealth.com/rates/",
-   "read": "2027-01-02T00:14:42Z",
+   "read": "2027-01-02T02:51:52Z",
    "auto": true
   },
   {
@@ -43,7 +43,7 @@
    "ytd": 4.24,
    "asOf": "December 30, 2026",
    "source": "https://jm.scotiabank.com/scotia-investments/fund-prices.html",
-   "read": "2027-01-02T00:14:42Z",
+   "read": "2027-01-02T02:51:52Z",
    "auto": true
   },
   {
@@ -58,7 +58,7 @@
    "ytd": 3.31,
    "asOf": "December 30, 2026",
    "source": "https://jm.scotiabank.com/scotia-investments/fund-prices.html",
-   "read": "2027-01-02T00:14:42Z",
+   "read": "2027-01-02T02:51:52Z",
    "auto": true
   },
   {
@@ -89,7 +89,7 @@
    "ytd": 7.8,
    "asOf": "December 29, 2026",
    "source": "https://gk-capital.com/gk-mutual-funds/",
-   "read": "2027-01-02T00:14:42Z",
+   "read": "2027-01-02T02:51:52Z",
    "auto": true
   },
   {
@@ -115,7 +115,7 @@
    "asOf": "January 1, 2027",
    "source": "https://jm.jmmb.com/rates-fees",
    "note": "This is the only money market rate JMMB lists on its public rates page. Ask JMMB for Sure Investor rates.",
-   "read": "2027-01-02T00:14:42Z",
+   "read": "2027-01-02T02:51:52Z",
    "auto": true
   },
   {
@@ -227,5 +227,5 @@
    "https://taxsummaries.pwc.com/jamaica/corporate/withholding-taxes"
   ]
  },
- "fetched": "2027-01-02T00:14:42Z"
+ "fetched": "2027-01-02T02:51:52Z"
 }
